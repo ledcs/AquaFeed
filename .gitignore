@@ -1,0 +1,15 @@
+# Banco de dados e imagens locais
+aquafeed.db
+uploads/
+
+# Python e ambiente virtual
+__pycache__/
+*.pyc
+venv/
+.venv/
+env/
+
+# Variáveis de ambiente e sistema
+.env
+.DS_Store
+Thumbs.db
